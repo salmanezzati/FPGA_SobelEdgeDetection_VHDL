@@ -1,0 +1,9 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/sim/testbench_sobel.vhd,1796886077,vhdl2008,C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/sim/top.vhd,,,testbench_sobel,,,,,,,,
+C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/sim/top.vhd,1796830272,vhdl2008,,,,top,,,,,,,,
+C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/src/core_sobel.vhd,1796830243,vhdl2008,C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/src/main_sobel.vhd,,,core_sobel,,,,,,,,
+C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/src/main_sobel.vhd,1796830243,vhdl2008,C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/sim/top.vhd,,,main_sobel,,,,,,,,
+C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/src/mem_sobel.vhd,1796830243,vhdl2008,C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/sim/top.vhd,,,mem_sobel,,,,,,,,

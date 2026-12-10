@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1796887681">
+  <File Type="OPT-HWDEF" Name="core_sobel.hwdef"/>
+  <File Type="ROUTE-BUS-SKEW" Name="core_sobel_bus_skew_routed.rpt"/>
+  <File Type="PA-DCP" Name="core_sobel.dcp"/>
+  <File Type="ROUTE-PWR" Name="core_sobel_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="core_sobel.tcl"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="core_sobel_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="core_sobel_timing_summary_init.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="core_sobel_power_summary_routed.pb"/>
+  <File Type="OPT-RQA-PB" Name="core_sobel_rqa_opted.pb"/>
+  <File Type="REPORTS-TCL" Name="core_sobel_reports.tcl"/>
+  <File Type="OPT-TIMING" Name="core_sobel_timing_summary_opted.rpt"/>
+  <File Type="OPT-DCP" Name="core_sobel_opt.dcp"/>
+  <File Type="OPT-DRC" Name="core_sobel_drc_opted.rpt"/>
+  <File Type="PWROPT-DCP" Name="core_sobel_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="core_sobel_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="core_sobel_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="core_sobel_placed.dcp"/>
+  <File Type="PLACE-IO" Name="core_sobel_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="core_sobel_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="core_sobel_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="core_sobel_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="core_sobel_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="core_sobel_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="core_sobel_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BIN" Name="core_sobel.bin"/>
+  <File Type="PLACE-TIMING" Name="core_sobel_timing_summary_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="core_sobel_power_routed.rpx"/>
+  <File Type="PLACE-RQA-PB" Name="core_sobel_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="core_sobel_postplace_pwropt.dcp"/>
+  <File Type="BITSTR-MSK" Name="core_sobel.msk"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="core_sobel_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="core_sobel_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="core_sobel_drc_physopted.rpt"/>
+  <File Type="BITSTR-RBT" Name="core_sobel.rbt"/>
+  <File Type="PHYSOPT-TIMING" Name="core_sobel_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="core_sobel_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="core_sobel_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="core_sobel_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="core_sobel_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="core_sobel_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="core_sobel_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="core_sobel_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="core_sobel_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="core_sobel_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-RQS-PB" Name="core_sobel_rqs_routed.pb"/>
+  <File Type="ROUTE-STATUS" Name="core_sobel_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="core_sobel_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="core_sobel_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="core_sobel_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="core_sobel_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="core_sobel_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="core_sobel_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="core_sobel_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="core_sobel_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="core_sobel_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="core_sobel_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="core_sobel_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="core_sobel_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="core_sobel_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="core_sobel_bus_skew_postroute_physopted.rpt"/>
+  <File Type="BG-BIT" Name="core_sobel.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="core_sobel_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="core_sobel_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-NKY" Name="core_sobel.nky"/>
+  <File Type="BITSTR-BMM" Name="core_sobel_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="core_sobel.mmi"/>
+  <File Type="PDI-FILE" Name="core_sobel.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="core_sobel_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="core_sobel_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="core_sobel.rcfi"/>
+  <File Type="CFI_FILE" Name="core_sobel.cfi"/>
+  <File Type="RNPI_FILE" Name="core_sobel.rnpi"/>
+  <File Type="NPI_FILE" Name="core_sobel.npi"/>
+  <File Type="RBD_FILE" Name="core_sobel.rbd"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="core_sobel.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="core_sobel.sysdef"/>
+  <File Type="BG-BGN" Name="core_sobel.bgn"/>
+  <File Type="BG-DRC" Name="core_sobel.drc"/>
+  <File Type="RDI-RDI" Name="core_sobel.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="core_sobel_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="core_sobel_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/../src/core_sobel.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/main_sobel.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/mem_sobel.vhd">
+      <FileInfo SFType="VHDL2008">
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="core_sobel"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2024"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

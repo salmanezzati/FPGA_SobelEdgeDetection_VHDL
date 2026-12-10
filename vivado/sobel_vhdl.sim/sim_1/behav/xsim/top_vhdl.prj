@@ -1,0 +1,10 @@
+# compile vhdl design source files
+vhdl2008 xil_defaultlib  \
+"../../../../../src/core_sobel.vhd" \
+"../../../../../src/main_sobel.vhd" \
+"../../../../../src/mem_sobel.vhd" \
+"../../../../../sim/testbench_sobel.vhd" \
+"../../../../../sim/top.vhd" \
+
+# Do not sort compile order
+nosort

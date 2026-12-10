@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/sim/testbench_sobel.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'testbench_sobel'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/sim/top.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'top'

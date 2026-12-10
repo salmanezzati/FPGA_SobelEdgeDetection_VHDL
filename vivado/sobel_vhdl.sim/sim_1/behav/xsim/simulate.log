@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+Note: Simulation beendet: 304964 Ergebnispixel in result_img.txt geschrieben.
+Time: 9171335 ns  Iteration: 1  Process: /top/testbench_sobel_ins/stim  File: C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/sim/testbench_sobel.vhd
+$stop called at time : 9171335 ns : File "C:/SEz/Meine_Projekte/Xilinx/Vivado/FPGA_SobelEdgeDetection_VHDL/sim/testbench_sobel.vhd" Line 217
